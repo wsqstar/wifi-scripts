@@ -1,13 +1,13 @@
 @echo off
 chcp 65001 >nul
-title WiFi 自动重连监控程序
+title WiFi Auto Reconnect Monitor
 
 echo ==================================
-echo WiFi 自动重连监控程序
+echo WiFi Auto Reconnect Monitor
 echo ==================================
-echo 目标网络: HKUSTGZ
-echo 检测间隔: 60秒
-echo 断开阈值: 10分钟
+echo Target Network: HKUSTGZ
+echo Check Interval: 60 seconds
+echo Disconnect Threshold: 10 minutes
 echo ==================================
 
 powershell -ExecutionPolicy Bypass -File "%~dp0wifi_auto_reconnect.ps1"
